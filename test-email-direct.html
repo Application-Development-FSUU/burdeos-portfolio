@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Direct Email Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; max-width: 600px; margin: 0 auto; }
+        .test-button { 
+            display: inline-block; 
+            padding: 12px 24px; 
+            background: #3b82f6; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 6px; 
+            margin: 10px 0;
+        }
+        .test-button:hover { background: #2563eb; }
+        .warning { background: #fef3c7; border: 1px solid #f59e0b; padding: 15px; border-radius: 6px; margin: 20px 0; }
+        .info { background: #dbeafe; border: 1px solid #3b82f6; padding: 15px; border-radius: 6px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <h1>📧 Email Troubleshooting Test</h1>
+    
+    <div class="warning">
+        <strong>⚠️ Important:</strong> This test will help us identify why emails aren't being received.
+    </div>
+    
+    <div class="info">
+        <strong>📋 What to check:</strong>
+        <ul>
+            <li>Does your email client open?</li>
+            <li>Is the recipient email correct?</li>
+            <li>Is the email going to spam/junk folder?</li>
+            <li>Are you clicking "Send" in your email client?</li>
+        </ul>
+    </div>
+    
+    <h3>Test 1: Simple Email</h3>
+    <p>This should open your email client with a basic email:</p>
+    <a href="mailto:phoebeaclaoburdeos@gmail.com" class="test-button">
+        📧 Open Simple Email
+    </a>
+    
+    <h3>Test 2: Email with Subject</h3>
+    <p>This includes a subject line:</p>
+    <a href="mailto:phoebeaclaoburdeos@gmail.com?subject=Test from Portfolio" class="test-button">
+        📧 Open Email with Subject
+    </a>
+    
+    <h3>Test 3: Full Email (Like Your Form)</h3>
+    <p>This mimics exactly what your form sends:</p>
+    <a href="mailto:phoebeaclaoburdeos@gmail.com?subject=Contact from Portfolio&body=Message: Test message%0AUser Email: test@example.com%0ASent to: phoebeaclaoburdeos@gmail.com" class="test-button">
+        📧 Open Full Test Email
+    </a>
+    
+    <h3>Test 4: Alternative Email Address</h3>
+    <p>Let's test if the issue is with your email address:</p>
+    <a href="mailto:test@example.com?subject=Test Email" class="test-button">
+        📧 Test with Different Email
+    </a>
+    
+    <div class="warning">
+        <strong>🔍 Troubleshooting Steps:</strong>
+        <ol>
+            <li>Try each test button above</li>
+            <li>Check if your email client opens</li>
+            <li>Verify the recipient email is exactly: <code>phoebeaclaoburdeos@gmail.com</code></li>
+            <li>Check your spam/junk folder</li>
+            <li>Make sure you're clicking "Send" in your email client</li>
+            <li>Try sending to yourself first to test</li>
+        </ol>
+    </div>
+    
+    <div class="info">
+        <strong>💡 Possible Issues:</strong>
+        <ul>
+            <li><strong>Spam Filter:</strong> Emails might be going to spam</li>
+            <li><strong>Email Address:</strong> Double-check the email address is correct</li>
+            <li><strong>Email Client:</strong> Your email client might not be configured</li>
+            <li><strong>Not Sent:</strong> Email client opened but user didn't click "Send"</li>
+        </ul>
+    </div>
+</body>
+</html>

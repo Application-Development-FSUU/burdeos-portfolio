@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .test-button { 
+            display: inline-block; 
+            padding: 12px 24px; 
+            background: #3b82f6; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 6px; 
+            margin: 10px 0;
+        }
+        .test-button:hover { background: #2563eb; }
+    </style>
+</head>
+<body>
+    <h1>Email Link Test</h1>
+    <p>Click the button below to test the email functionality:</p>
+    
+    <a href="mailto:phoebeaclaoburdeos@gmail.com?subject=Contact from Portfolio" class="test-button">
+        Email me (Test)
+    </a>
+    
+    <br><br>
+    
+    <h3>Alternative Test:</h3>
+    <button onclick="window.location.href='mailto:phoebeaclaoburdeos@gmail.com?subject=Contact from Portfolio'" class="test-button">
+        Email me (JavaScript)
+    </button>
+    
+    <br><br>
+    
+    <h3>Direct Link Test:</h3>
+    <a href="mailto:phoebeaclaoburdeos@gmail.com" class="test-button">
+        Simple Email Link
+    </a>
+</body>
+</html>
